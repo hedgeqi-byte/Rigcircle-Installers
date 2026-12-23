@@ -12,7 +12,7 @@ Official desktop installers for **[Rig Circle](https://rigcircle.live)**: pool y
 | Windows 10 / 11 (64-bit) | [`RigCircle-0.1-windows-setup.exe`](https://github.com/hedgeqi-byte/Rigcircle-Installers/releases/download/v0.1/RigCircle-0.1-windows-setup.exe) | 37 MB |
 | Ubuntu / Debian (x86_64) | [`RigCircle-0.1-linux-x64.deb`](https://github.com/hedgeqi-byte/Rigcircle-Installers/releases/download/v0.1/RigCircle-0.1-linux-x64.deb) | 165 MB |
 | Other Linux (x86_64) | [`RigCircle-0.1-linux-x64.tar.gz`](https://github.com/hedgeqi-byte/Rigcircle-Installers/releases/download/v0.1/RigCircle-0.1-linux-x64.tar.gz) | 232 MB |
-| macOS 13.3+ (Apple Silicon and Intel) | [`RigCircle-0.1-mac.dmg`](https://github.com/hedgeqi-byte/Rigcircle-Installers/releases/download/v0.1/RigCircle-0.1-mac.dmg) | 122 MB |
+| macOS | Coming soon. On Apple Silicon you can use the Python package today. | |
 
 ## Install
 
@@ -31,8 +31,7 @@ Uninstall with `sudo apt remove rigcircle`.
 Upgrading from 1.1.0? Run `sudo apt remove rigcircle` first. apt sees 0.1 as an older version and won't replace 1.1.0 on its own.
 
 ### macOS
-1. Open `RigCircle-0.1-mac.dmg` and drag **Rig Circle** into **Applications**.
-2. Open it from Applications. If macOS says it can't check the app, click **Done**, then go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
+The macOS app is coming soon. On Apple Silicon Macs you can use the Python package below.
 
 ### Other Linux
 No administrator rights needed. Requires glibc 2.38+ (Ubuntu 24.04, Debian 13, Fedora 39 or newer).
@@ -61,13 +60,11 @@ Only share your circle's secret with people you trust: members can see the promp
 
 ```
 60f1482109ac76dc71a341e4c30fc00f03d6b67033a37bdf0dcc2c37300e7bf1  RigCircle-0.1-windows-setup.exe
-e130ff8e4c956df63efd1b168f4bf177cace5457b0d6c3db4750521b997988c2  RigCircle-0.1-mac.dmg
 f2b1c522b51a452f9c0c189fd0e70430d02bf606e7f087613cec759a0285fb9a  RigCircle-0.1-linux-x64.deb
 016cd164a1b4b8e5e94ab2d60aa53a496fe6e7c3216b501ab473d1e7191c45d1  RigCircle-0.1-linux-x64.tar.gz
 ```
 
 - Windows (PowerShell): `Get-FileHash .\RigCircle-0.1-windows-setup.exe`
-- macOS: `shasum -a 256 RigCircle-0.1-mac.dmg`
 - Linux: `sha256sum RigCircle-0.1-linux-x64.deb`
 
 ## Status
